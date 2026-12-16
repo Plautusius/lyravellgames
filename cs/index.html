@@ -21,7 +21,7 @@
 <link rel="icon" type="image/png" href="../assets/img/favicon.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/VoidTitle.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=20261216">
 </head>
 <body>
 <a class="skip" href="#main">Přeskočit na obsah</a>
@@ -30,9 +30,10 @@
   <div class="wrap">
     <a class="brand" href="./"><img src="../assets/img/emblem.webp" alt="" width="40" height="40"><span>LYRAVELL GAMES</span></a>
     <nav class="nav" aria-label="Hlavní">
-      <a href="#trailer">Trailer</a>
+      <a class="hide-sm" href="#trailer">Trailer</a>
       <a href="#game">Hra</a>
-      <a href="soukromi.html">Soukromí</a>
+      <a class="hide-sm" href="soukromi.html">Soukromí</a>
+      <a class="nav-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs" rel="noopener">Google Play</a>
       <a class="lang" href="../" hreflang="en" lang="en">EN</a>
     </nav>
   </div>
@@ -42,11 +43,12 @@
   <div class="hero">
     <div class="wrap">
       <h1 class="px-title">VOIDTIDE</h1>
-      <p class="tagline px-body">Znič Void Lorda&hellip; nebo tě pohltí.</p>
+      <p class="tagline px-body">Znič Void Lorda&hellip; nebo tě pohltí prázdnota.</p>
       <p class="lead">Pixelartová roguelite hra o přežití. Vyber si hrdinu, sbírej zbraně, spojuj je v silnější a získej přízeň bohů &mdash; zatímco kolem tebe stoupá příliv prázdnoty.</p>
+      <p class="perks">Vyzkoušej zdarma &middot; Bez reklam &middot; Hraj offline &middot; Jednorázový nákup</p>
       <div class="cta">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs" rel="noopener">Stáhnout na Google Play</a>
-        <a class="btn" href="#trailer">Pustit trailer</a>
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs" rel="noopener">Stáhnout na Google Play</a>
+        <a class="btn btn-ghost" href="#trailer">Pustit trailer</a>
       </div>
     </div>
   </div>
@@ -60,6 +62,11 @@
           Tvůj prohlížeč video neumí přehrát. <a href="../assets/video/voidtide-trailer-720p.mp4">Stáhnout trailer</a>.
         </video>
       </div>
+      <div class="cta-block">
+        <p><strong>Postavíš se Void Lordovi?</strong> První svět a dva hrdiny si zahraješ zdarma.</p>
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs" rel="noopener">Stáhnout na Google Play</a>
+        <p class="small">Další videa najdeš na <a href="https://www.youtube.com/channel/UCbjNV4UgmaTGJTN7pyBDInQ" rel="noopener">našem YouTube kanálu</a>.</p>
+      </div>
     </div>
   </section>
 
@@ -67,24 +74,34 @@
     <div class="wrap two-col">
       <div>
         <h2 class="px-title">HRA</h2>
-        <p>Každá hra začíná nenápadně. Pár nepřátel, jedna zbraň a dlouhá cesta před tebou. Pak přijde příliv &mdash; a nepřátelé se valí ze všech stran. Sbírej úrovně, vybírej vylepšení, spojuj zbraně, přijímej požehnání bohů a postav se obludným bossům na cestě k Void Lordovi.</p>
+        <p>Každá hra začíná nenápadně. Pár nepřátel, jedna zbraň a dlouhá cesta před tebou. Pak přijde příliv &mdash; a nepřátelé se valí ze všech stran. Postupuj na vyšší úrovně, vybírej vylepšení, spojuj zbraně, přijímej požehnání bohů a postav se obludným bossům na cestě k Void Lordovi.</p>
         <ul class="features">
           <li><b>7</b><span>hrdinů, každý s jiným stylem hry</span></li>
           <li><b>5</b><span>světů, od Říše prázdnoty po Inferno</span></li>
-          <li><b>8</b><span>zbraní a <strong>11</strong> spojení, která je kombinují</span></li>
+          <li><b>8</b><span>zbraní a <strong>11</strong> mocných fúzí</span></li>
           <li><b>5</b><span>bohů, kteří ti po cestě nabízejí své dary</span></li>
-          <li><b>36</b><span>druhů nepřátel, minibossů a bossů</span></li>
+          <li><b>36</b><span>druhů nepřátel, k tomu <strong>8</strong> minibossů a Void Lord</span></li>
+        </ul>
+        <h3 class="sub">Stvořená pro telefon</h3>
+        <ul class="ticks">
+          <li>Ovládání nakláněním telefonu nebo jedním prstem kdekoli na obrazovce</li>
+          <li>Hru můžeš kdykoli pozastavit &mdash; počká na tebe</li>
+          <li>Nastavení grafiky pro starší telefony</li>
+          <li>Čeština, angličtina, němčina, španělština, tagalština a čínština (zjednodušená i tradiční)</li>
         </ul>
       </div>
       <aside class="offer" aria-labelledby="offer-h">
-        <h3 id="offer-h">Vyzkoušej zdarma, kup jednou</h3>
-        <p>Na Androidu je první svět a dva hrdinové zdarma.</p>
+        <h3 id="offer-h">Vyzkoušej zdarma. Zaplať jen jednou.</h3>
+        <p>První svět a dva hrdiny si na Androidu zahraješ zdarma.</p>
         <ul>
-          <li>Plnou hru odemkne jednorázový nákup</li>
+          <li>Plnou verzi odemkneš jediným nákupem</li>
           <li>Žádné reklamy</li>
           <li>Žádné předplatné</li>
-          <li>Hraje se i bez internetu</li>
+          <li>Žádné čekání na energii</li>
+          <li>Hraj i bez připojení k internetu</li>
+          <li>Všechny budoucí aktualizace v ceně</li>
         </ul>
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs" rel="noopener">Stáhnout na Google Play</a>
       </aside>
     </div>
   </section>
@@ -126,6 +143,18 @@
         <li><img src="../assets/img/worlds/toxic_swamp.webp" alt="" width="400" height="225" loading="lazy"><span>Jedovatý močál</span></li>
         <li><img src="../assets/img/worlds/inferno.webp" alt="" width="400" height="225" loading="lazy"><span>Inferno</span></li>
       </ul>
+    </div>
+  </section>
+
+  <section id="studio">
+    <div class="wrap narrow">
+      <h2 class="px-title">O STUDIU</h2>
+      <p>Lyravell Games je malé nezávislé studio z Česka a Voidtide je jeho první hra. Vznikla v listopadu 2025 jako malý pokus v Pythonu &mdash; a rostla, až přišla otázka: proč ji nevydat? Kvůli telefonům se celá hra přestavěla v Unity, což dalo mnohem víc práce, než se čekalo. Zhruba po roce je Voidtide venku.</p>
+      <p>Cíl zůstal jednoduchý: hra, kterou si užiješ i bez internetu, bez reklam, předplatného a čekání na energii.</p>
+      <p>Dotazy, nahlášení chyb nebo média: <a href="mailto:info@lyravellgames.cz">info@lyravellgames.cz</a> &middot; <a href="https://www.youtube.com/channel/UCbjNV4UgmaTGJTN7pyBDInQ" rel="noopener">YouTube</a></p>
+      <div class="cta-block">
+        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs" rel="noopener">Stáhnout na Google Play</a>
+      </div>
     </div>
   </section>
 </main>
