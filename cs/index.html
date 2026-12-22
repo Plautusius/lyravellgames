@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; media-src 'self'; style-src 'self'; font-src 'self'; script-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Voidtide — Lyravell Games</title>
-<meta name="description" content="Voidtide je pixelartová akční roguelite hra o přežití od studia Lyravell Games. Vyber hrdinu, přežij příliv prázdnoty a znič Void Lorda. Nyní na Google Play.">
+<title>Lyravell Games — Voidtide a Jméno v hlíně</title>
+<meta name="description" content="Lyravell Games je malé nezávislé studio z Česka. Zahraj si Voidtide, pixelartovou roguelite hru o přežití, a Jméno v hlíně, detektivku z Prahy roku 1890 zdarma. Obě na Google Play.">
 <link rel="canonical" href="https://lyravellgames.cz/cs/">
 <link rel="alternate" hreflang="en" href="https://lyravellgames.cz/">
 <link rel="alternate" hreflang="cs" href="https://lyravellgames.cz/cs/">
 <link rel="alternate" hreflang="x-default" href="https://lyravellgames.cz/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Voidtide — Lyravell Games">
-<meta property="og:description" content="Znič Void Lorda… nebo tě pohltí. Pixelartová roguelite hra o přežití, nyní na Google Play.">
+<meta property="og:title" content="Lyravell Games">
+<meta property="og:description" content="Dvě hry, dvě úplně jiné nálady: Voidtide a Jméno v hlíně. Obě se hrají offline a bez reklam.">
 <meta property="og:image" content="https://lyravellgames.cz/assets/img/og-image.jpg">
 <meta property="og:url" content="https://lyravellgames.cz/cs/">
 <meta property="og:locale" content="cs_CZ">
@@ -21,140 +21,69 @@
 <link rel="icon" type="image/png" href="../assets/img/favicon.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/VoidTitle.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=20261216">
+<link rel="stylesheet" href="../assets/site.css?v=20261222">
 </head>
 <body>
 <a class="skip" href="#main">Přeskočit na obsah</a>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/img/emblem.webp" alt="" width="40" height="40"><span>LYRAVELL GAMES</span></a>
+    <a class="brand" href="./" aria-current="page"><img src="../assets/img/emblem.webp" alt="" width="40" height="40"><span>LYRAVELL GAMES</span></a>
     <nav class="nav" aria-label="Hlavní">
-      <a class="hide-sm" href="#trailer">Trailer</a>
-      <a href="#game">Hra</a>
+      <a href="voidtide/">Voidtide</a>
+      <a href="jmeno-v-hline/">Jméno v hlíně</a>
       <a class="hide-sm" href="soukromi.html">Soukromí</a>
-      <a class="nav-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs" rel="noopener">Google Play</a>
       <a class="lang" href="../" hreflang="en" lang="en">EN</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-  <div class="hero">
+  <div class="studio-intro">
     <div class="wrap">
-      <h1 class="px-title">VOIDTIDE</h1>
-      <p class="tagline px-body">Znič Void Lorda&hellip; nebo tě pohltí prázdnota.</p>
-      <p class="lead">Pixelartová roguelite hra o přežití. Vyber si hrdinu, sbírej zbraně, spojuj je v silnější a získej přízeň bohů &mdash; zatímco kolem tebe stoupá příliv prázdnoty.</p>
-      <p class="perks">Vyzkoušej zdarma &middot; Bez reklam &middot; Hraj offline &middot; Jednorázový nákup</p>
-      <div class="cta">
-        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs" rel="noopener">Stáhnout na Google Play</a>
-        <a class="btn btn-ghost" href="#trailer">Pustit trailer</a>
-      </div>
+      <h1 class="px-title">LYRAVELL GAMES</h1>
+      <p>Malé nezávislé hry pro Android. Hrají se offline a bez reklam.</p>
     </div>
   </div>
 
-  <section id="trailer">
-    <div class="wrap">
-      <h2 class="px-title">TRAILER</h2>
-      <div class="video-box">
-        <video controls preload="none" playsinline poster="../assets/img/trailer-poster.webp">
-          <source src="../assets/video/voidtide-trailer-720p.mp4" type="video/mp4">
-          Tvůj prohlížeč video neumí přehrát. <a href="../assets/video/voidtide-trailer-720p.mp4">Stáhnout trailer</a>.
-        </video>
-      </div>
-      <div class="cta-block">
-        <p><strong>Postavíš se Void Lordovi?</strong> První svět a dva hrdiny si zahraješ zdarma.</p>
-        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs" rel="noopener">Stáhnout na Google Play</a>
-        <p class="small">Sleduj Lyravell Games na <a href="https://www.youtube.com/channel/UCbjNV4UgmaTGJTN7pyBDInQ" rel="noopener">YouTube</a>.</p>
-      </div>
-    </div>
-  </section>
+  <section class="games" aria-label="Naše hry">
+    <div class="wrap game-cards">
+      <article class="game-card card-voidtide" id="game">
+        <a class="card-img" href="voidtide/" tabindex="-1" aria-hidden="true"><img src="../assets/img/card-voidtide.webp" alt="" width="800" height="450"></a>
+        <div class="card-body">
+          <p class="card-genre">Akční roguelite o přežití</p>
+          <h2 class="px-title"><a href="voidtide/">VOIDTIDE</a></h2>
+          <p class="card-line">S každou minutou temnota sílí. Kdesi za hordou nepřátel čeká Void Lord.</p>
+          <p class="card-badge">Vyzkoušej zdarma &middot; Android &middot; <a class="card-trailer" id="trailer" href="voidtide/#trailer">Pustit trailer</a></p>
+          <div class="card-cta">
+            <a class="btn btn-ghost" href="voidtide/">O hře</a>
+            <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs&amp;utm_source=website&amp;utm_campaign=home-card" rel="noopener">Google Play</a>
+          </div>
+        </div>
+      </article>
 
-  <section id="game">
-    <div class="wrap two-col">
-      <div>
-        <h2 class="px-title">HRA</h2>
-        <p>Každá hra začíná nenápadně. Pár nepřátel, jedna zbraň a dlouhá cesta před tebou. Pak přijde příliv &mdash; a nepřátelé se valí ze všech stran. Postupuj na vyšší úrovně, vybírej vylepšení, spojuj zbraně, přijímej požehnání bohů a postav se obludným bossům na cestě k Void Lordovi.</p>
-        <ul class="features">
-          <li><b>7</b><span>hrdinů, každý s jiným stylem hry</span></li>
-          <li><b>5</b><span>světů, od Říše prázdnoty po Inferno</span></li>
-          <li><b>8</b><span>zbraní a <strong>11</strong> mocných fúzí ze zbraní a pasivních schopností</span></li>
-          <li><b>5</b><span>bohů, kteří ti po cestě nabízejí své dary</span></li>
-          <li><b>36</b><span>druhů nepřátel, k tomu <strong>8</strong> minibossů a Void Lord</span></li>
-        </ul>
-        <h3 class="sub">Stvořená pro telefon</h3>
-        <ul class="ticks">
-          <li>Ovládání nakláněním telefonu nebo jedním prstem kdekoli na obrazovce</li>
-          <li>Hru můžeš kdykoli pozastavit &mdash; počká na tebe</li>
-          <li>Nastavení grafiky pro starší telefony</li>
-          <li>Čeština, angličtina, němčina, španělština, tagalština a čínština (zjednodušená i tradiční)</li>
-        </ul>
-      </div>
-      <aside class="offer" aria-labelledby="offer-h">
-        <h3 id="offer-h">Vyzkoušej zdarma. Zaplať jen jednou.</h3>
-        <p>První svět a dva hrdiny si na Androidu zahraješ zdarma.</p>
-        <ul>
-          <li>Plnou verzi odemkneš jediným nákupem</li>
-          <li>Žádné reklamy</li>
-          <li>Žádné předplatné</li>
-          <li>Žádné čekání na energii</li>
-          <li>Hraj i bez připojení k internetu</li>
-          <li>Všechny budoucí aktualizace v ceně</li>
-        </ul>
-        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs" rel="noopener">Stáhnout na Google Play</a>
-      </aside>
-    </div>
-  </section>
-
-  <section id="screens">
-    <div class="wrap">
-      <h2 class="px-title">Z HRY</h2>
-      <div class="gallery">
-        <figure><img src="../assets/img/shot-swarm.webp" alt="Hrdina obklopený obrovským rojem nepřátel v Říši prázdnoty" width="1280" height="720" loading="lazy"><figcaption>Příliv stoupá</figcaption></figure>
-        <figure><img src="../assets/img/shot-boss.webp" alt="Obří ledový had útočí na hráče" width="1280" height="720" loading="lazy"><figcaption>Obludní bossové</figcaption></figure>
-        <figure><img src="../assets/img/shot-inferno.webp" alt="Stovky nepřátel obklopují hráče ve světě Inferno" width="1280" height="720" loading="lazy"><figcaption>Inferno</figcaption></figure>
-        <figure><img src="../assets/img/shot-frozen.webp" alt="Boj s davem nepřátel v Ledových pustinách" width="1280" height="720" loading="lazy"><figcaption>Ledové pustiny</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="heroes">
-    <div class="wrap">
-      <h2 class="px-title">HRDINOVÉ</h2>
-      <ul class="heroes">
-        <li><img src="../assets/img/heroes/void_walker.png" alt="" width="96" height="96">Void Walker<br><span class="free">zdarma k vyzkoušení</span></li>
-        <li><img src="../assets/img/heroes/pyromancer.png" alt="" width="96" height="96">Pyromancer<br><span class="free">zdarma k vyzkoušení</span></li>
-        <li><img src="../assets/img/heroes/cryomancer.png" alt="" width="96" height="96">Cryomancer</li>
-        <li><img src="../assets/img/heroes/storm_lord.png" alt="" width="96" height="96">Storm Lord</li>
-        <li><img src="../assets/img/heroes/shadow_reaper.png" alt="" width="96" height="96">Shadow Reaper</li>
-        <li><img src="../assets/img/heroes/berserker.png" alt="" width="96" height="96">Berserker</li>
-        <li><img src="../assets/img/heroes/chronomancer.png" alt="" width="96" height="96">Chronomancer</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="worlds">
-    <div class="wrap">
-      <h2 class="px-title">SVĚTY</h2>
-      <ul class="worlds">
-        <li><img src="../assets/img/worlds/void_realm.webp" alt="" width="400" height="225" loading="lazy"><span>Říše prázdnoty</span></li>
-        <li><img src="../assets/img/worlds/crystal_caverns.webp" alt="" width="400" height="225" loading="lazy"><span>Krystalové jeskyně</span></li>
-        <li><img src="../assets/img/worlds/frozen_wastes.webp" alt="" width="400" height="225" loading="lazy"><span>Ledové pustiny</span></li>
-        <li><img src="../assets/img/worlds/toxic_swamp.webp" alt="" width="400" height="225" loading="lazy"><span>Jedovatý močál</span></li>
-        <li><img src="../assets/img/worlds/inferno.webp" alt="" width="400" height="225" loading="lazy"><span>Inferno</span></li>
-      </ul>
+      <article class="game-card card-clay">
+        <a class="card-img" href="jmeno-v-hline/" tabindex="-1" aria-hidden="true"><img src="../assets/img/card-clay.webp" alt="" width="800" height="450"></a>
+        <div class="card-body">
+          <p class="card-genre">Detektivní point-and-click příběh</p>
+          <h2 class="clay-title"><a href="jmeno-v-hline/">JMÉNO V HLÍNĚ</a></h2>
+          <p class="card-line">Praha, 1890. Sazeč je mrtvý. Jediná věta ve tvém hlášení může někoho stát život.</p>
+          <p class="card-badge">Celá zdarma &middot; Android</p>
+          <div class="card-cta">
+            <a class="btn btn-ghost" href="jmeno-v-hline/">O hře</a>
+            <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.anameinclay&amp;hl=cs&amp;utm_source=website&amp;utm_campaign=home-card" rel="noopener">Google Play</a>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
   <section id="studio">
     <div class="wrap narrow">
       <h2 class="px-title">O STUDIU</h2>
-      <p>Lyravell Games je malé nezávislé studio z Česka a Voidtide je jeho první hra. Vznikla v listopadu 2025 jako malý pokus v Pythonu &mdash; a rostla, až přišla otázka: proč ji nevydat? Kvůli telefonům se celá hra přestavěla v Unity, což dalo mnohem víc práce, než se čekalo. Po více než roce vývoje vyšel Voidtide 16. prosince 2026 na Google Play.</p>
-      <p>Cíl zůstal jednoduchý: hra, kterou si užiješ i bez internetu, bez reklam, předplatného a čekání na energii.</p>
+      <p>Lyravell Games je malé nezávislé studio z Česka. Jeho hry si užiješ i bez internetu, bez reklam, předplatného a čekání na energii.</p>
+      <p>První hra, <a href="voidtide/">Voidtide</a>, vznikla v listopadu 2025 jako malý pokus v Pythonu a 16. prosince 2026 vyšla na Google Play. Druhá, <a href="jmeno-v-hline/">Jméno v hlíně</a>, je krátký detektivní příběh z Prahy zaplavené povodní roku 1890. Vyšla 22. prosince 2026.</p>
       <p>Dotazy, nahlášení chyb nebo média: <a href="mailto:info@lyravellgames.cz">info@lyravellgames.cz</a> &middot; <a href="https://www.youtube.com/channel/UCbjNV4UgmaTGJTN7pyBDInQ" rel="noopener">YouTube</a></p>
-      <div class="cta-block">
-        <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.lyravellgames.voidtide&amp;hl=cs" rel="noopener">Stáhnout na Google Play</a>
-      </div>
     </div>
   </section>
 </main>
@@ -170,6 +99,8 @@
       <p>&copy; 2026 Lyravell Games</p>
     </div>
     <nav aria-label="Patička">
+      <a href="voidtide/">Voidtide</a>
+      <a href="jmeno-v-hline/">Jméno v hlíně</a>
       <a href="soukromi.html">Zásady ochrany soukromí</a>
       <a href="../" hreflang="en" lang="en">English</a>
     </nav>

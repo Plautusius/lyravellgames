@@ -166,3 +166,87 @@ h3.sub { color: var(--gold); margin: 28px 0 10px; }
 .ticks li { margin: 4px 0; }
 .narrow { max-width: 760px; }
 @media (max-width: 480px) { .nav .hide-sm { display: none; } }
+
+/* Stranka studia a karty her (22.12.2026) */
+.studio-intro { padding: 56px 0 8px; text-align: center; }
+.studio-intro h1 { margin: 0 0 10px; font-size: 32px; color: var(--gold); }
+@media (min-width: 760px) { .studio-intro h1 { font-size: 48px; } }
+.studio-intro p { margin: 0; color: var(--muted); }
+section.games { padding: 32px 0 72px; }
+.game-cards { display: grid; gap: 24px; }
+@media (min-width: 860px) { .game-cards { grid-template-columns: 1fr 1fr; } }
+.game-card { display: flex; flex-direction: column; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
+.game-card .card-img img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.card-body { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
+.card-genre { margin: 0 0 6px; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); }
+.game-card h2 { margin: 0 0 12px; }
+.game-card h2 a { color: inherit; text-decoration: none; }
+.card-line { margin: 0 0 14px; font-size: 18px; }
+.card-badge { margin: auto 0 16px; font-weight: 600; font-size: 15px; }
+.card-cta { display: flex; flex-wrap: wrap; gap: 10px; }
+.game-card .small { margin: 14px 0 0; }
+.card-voidtide { background: linear-gradient(160deg, #1d1236, #120a24); border-color: #4c3480; }
+.card-voidtide h2 { font-size: 40px; color: var(--gold); text-shadow: 0 3px 0 var(--gold-deep); }
+.card-voidtide .card-badge { color: var(--gold); }
+.card-clay { background: linear-gradient(160deg, #1a2029, #0e1319); border-color: #3a4452; }
+.card-clay .card-line, .card-clay .card-badge { font-family: Georgia, "Palatino Linotype", "Book Antiqua", "Times New Roman", serif; }
+.card-clay .card-badge { color: #e6c38a; }
+.card-clay .btn-ghost { border-color: #e6c38a88; }
+.clay-title { font-family: Georgia, "Palatino Linotype", "Book Antiqua", "Times New Roman", serif; font-weight: 400; letter-spacing: 4px; color: #efe6d6; font-size: 30px; line-height: 1.15; }
+
+/* Odkaz na druhou hru */
+section.cross { padding: 48px 0; }
+.cross-card { display: grid; gap: 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); color: var(--text); text-decoration: none; }
+@media (min-width: 640px) { .cross-card { grid-template-columns: 240px 1fr; } }
+.cross-card img { width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.cross-card:hover { color: var(--text); border-color: var(--muted); }
+.cross-text { display: flex; flex-direction: column; gap: 6px; padding: 18px 22px; }
+.cross-kicker { font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); }
+.cross-text strong { font-size: 20px; }
+.cross-link { color: var(--violet); font-weight: 600; }
+.cross-clay { background: linear-gradient(160deg, #1a2029, #0e1319); border-color: #3a4452; }
+.cross-clay strong { font-family: Georgia, "Palatino Linotype", serif; font-weight: 400; color: #efe6d6; }
+.cross-clay .cross-link { color: #e6c38a; }
+.cross-voidtide { background: linear-gradient(160deg, #1d1236, #120a24); border-color: #4c3480; }
+.cross-voidtide strong { color: var(--gold); }
+
+/* A Name in Clay — vlastni nalada (modroseda, teple svetlo, patkove pismo) */
+body.clay {
+  --bg: #0c1117; --bg-2: #10161e; --panel: #151c25; --line: #28323f;
+  --text: #ebe4d8; --muted: #a3a9b3; --violet: #e6c38a; --gold: #e6c38a; --gold-deep: #9c7a45;
+  background: radial-gradient(ellipse at 70% 0%, #1b2532 0%, var(--bg) 60%) fixed, var(--bg);
+}
+body.clay a:hover { color: #f3d9ab; }
+body.clay .site-header { background: rgba(12, 17, 23, 0.9); }
+body.clay main p, body.clay main figcaption, body.clay .clay-facts { font-family: Georgia, "Palatino Linotype", "Book Antiqua", "Times New Roman", serif; }
+body.clay .btn-play { background: #e6c38a; border-color: #9c7a45; color: #1a140c; }
+body.clay .btn-play:hover { background: #f3d9ab; color: #1a140c; }
+body.clay .nav .nav-play { background: #e6c38a; color: #1a140c; }
+body.clay section + section { border-top-color: #1d2530; }
+.clay-hero { padding: 56px 0 64px; }
+.clay-hero-grid { display: grid; gap: 32px; align-items: center; }
+@media (min-width: 900px) { .clay-hero-grid { grid-template-columns: 0.9fr 1.1fr; } }
+.clay-hero .clay-title { margin: 0 0 12px; font-size: 38px; }
+@media (min-width: 760px) { .clay-hero .clay-title { font-size: 52px; } }
+.clay-date { margin: 0 0 12px; font-style: italic; color: #e6c38a; font-size: 20px; }
+.clay-hero .lead { margin: 0 0 24px; font-size: 19px; max-width: 34em; }
+.clay-hero .perks { margin: 16px 0 0; color: var(--muted); font-weight: 400; text-shadow: none; font-size: 15px; }
+.clay-hero-img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55); }
+.clay-h2 { font-family: Georgia, "Palatino Linotype", serif; font-weight: 400; letter-spacing: 2px; color: #efe6d6; font-size: 28px; }
+.quote { font-size: 22px; font-style: italic; color: #e6c38a; }
+.clay-shots { display: grid; gap: 20px; }
+@media (min-width: 760px) { .clay-shots { grid-template-columns: 1fr 1fr; } }
+.clay-shots figure { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #000; }
+.clay-shots img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.clay-shots figcaption { padding: 12px 14px; font-size: 15px; color: var(--muted); }
+.clay-shots figcaption strong { color: var(--text); }
+.clay-note { margin-top: 14px; }
+.clay-facts { display: grid; gap: 1px; margin: 0; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.clay-facts div { display: grid; grid-template-columns: 11em 1fr; gap: 12px; padding: 12px 16px; background: var(--panel); }
+@media (max-width: 480px) { .clay-facts div { grid-template-columns: 1fr; gap: 2px; } }
+.clay-facts dt { color: var(--muted); }
+.clay-facts dd { margin: 0; }
+.clay-closing { margin: 32px 0 0; text-align: center; font-style: italic; color: #e6c38a; font-size: 20px; }
+.card-cta { align-items: center; }
+.card-trailer { color: var(--violet); font-weight: 400; }
+.clay-hero .clay-title { font-size: clamp(30px, 4.2vw, 50px); letter-spacing: 3px; }
